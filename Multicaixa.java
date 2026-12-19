@@ -19,7 +19,7 @@ public class Multicaixa{
                     break;
                 case 2:
                     System.out.println(" Valor a Levantar: ");
-                    valor = sc.nextInt();
+                    valor = sc.nextDouble();
                     if(valor > 0 && valor <= saldo){
                         saldo -= valor;
                         System.out.println(" Levantamento Realizado: ");
@@ -44,11 +44,12 @@ public class Multicaixa{
                 case 4:
                     System.out.println(" Obrigado! ate breve: ");
                     break;
+                      }  while (opcao !=4);
                 default:
                     System.out.println(" Operação Invalida: ");
 
             }
-        }  while (opcao !=4);
+      
 
 
         sc.close();
